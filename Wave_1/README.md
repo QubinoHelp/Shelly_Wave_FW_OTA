@@ -1,3 +1,10 @@
+**version [14.01] - [2026-11-19]**
+
+- Added Parameter 117 "Device Reboot" (1 = reboot; value resets to 0).
+- Fixed Supervision Reports, causing slow responses and possible node dead status.
+- Fixed Overheat alarm reporting and automatic clearing.
+- Fixed Root Binary Switch Set could access outside the valid switch array.
+- 
 **version [14.00] - [2026-02-19]**
 - SDK with fixed dead node issue
 

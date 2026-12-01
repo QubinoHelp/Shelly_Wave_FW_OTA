@@ -1,3 +1,8 @@
+**version [14.02] - [2026-11-23]**
+
+- Fixed Supervision Reports were incorrectly sent, causing slow responses and possible node dead status.
+- Fixed Parameter 117 now resets to 0 immediately before reboot instead of on every device boot.
+
 **version [14.01] - [2026-02-03]**
 - Corrected Overvoltage threshold to 240+15%V
 
